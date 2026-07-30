@@ -1,0 +1,33 @@
+{
+  "slug": "invoicecraft",
+  "title": "InvoiceCraft",
+  "tagline": "Simple invoices, no sign-ups.",
+  "description": "A free, client-side invoice maker that lets you create, preview, and download professional invoices instantly. No accounts, no subscriptions, no data sent to any server.",
+  "niche": "Freelancers, solo entrepreneurs, and small business owners who need quick, no-fuss invoicing.",
+  "pages": [
+    "/",
+    "/preview"
+  ],
+  "visualCraft": "workbench",
+  "visualDirection": "Dark, tool-heavy layout with a large centered invoice canvas. Signature beat: a real-time live preview updates as you type in a side panel.",
+  "colorPalette": {
+    "bg": "#1e1e2f",
+    "fg": "#e0e0e0",
+    "accent": "#94a3b8",
+    "muted": "#64748b"
+  },
+  "fontPairing": {
+    "display": "IBM Plex Sans",
+    "body": "IBM Plex Sans"
+  },
+  "features": [
+    "Add line items with description, quantity, and unit price",
+    "Auto-calculates totals, taxes, and discounts",
+    "Live PDF preview that updates in real time",
+    "Download invoice as PDF (client-side, no server)",
+    "Pre-filled sample invoice to get started instantly",
+    "LocalStorage saves your last invoice draft"
+  ],
+  "scopeNotes": "No multi-currency support, no recurring invoices, no email sending, no database persistence beyond localStorage.",
+  "usesAi": false
+}

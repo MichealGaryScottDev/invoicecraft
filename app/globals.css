@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 20% 11%;        /* #1e1e2f */
+    --foreground: 0 0% 88%;           /* #e0e0e0 */
+    --card: 240 20% 14%;
+    --card-foreground: 0 0% 88%;
+    --primary: 215 13% 67%;           /* accent #94a3b8 mapped to HSL */
+    --primary-foreground: 240 20% 11%;
+    --secondary: 240 20% 17%;
+    --secondary-foreground: 0 0% 88%;
+    --muted: 240 20% 17%;
+    --muted-foreground: 215 15% 57%; /* #64748b */
+    --accent: 240 20% 17%;
+    --accent-foreground: 0 0% 88%;
+    --destructive: 0 45% 63%;
+    --border: 240 20% 22%;
+    --input: 240 20% 22%;
+    --ring: 215 13% 67%;
+    --radius: 0.75rem;               /* tighter for workbench */
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, hsla(215, 13%, 67%, 0.08), transparent 55%),
+      hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Scrollbar styling for workbench */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+
+  /* Focus ring */
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  /* Workbench panel: tighter radius, darker card */
+  .workbench-panel {
+    @apply rounded-xl bg-[hsl(var(--card))] ring-1 ring-[hsl(var(--border))] overflow-hidden;
+  }
+
+  /* Inline cell row for line items */
+  .cell-row {
+    @apply px-4 py-3 border-b border-[hsl(var(--border))/70] hover:bg-[hsl(var(--secondary))] transition-colors duration-150;
+  }
+
+  /* Mono output terminal feel */
+  .mono-preview {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "InvoiceCraft",
+  "tagline": "Simple invoices, no sign-ups.",
+  "description": "A free, client-side invoice maker that lets you create, preview, and download professional invoices instantly. No accounts, no subscriptions, no data sent to any server.",
+  "voice": "InvoiceCraft speaks plainly and directly, like a tool you reach for without thinking. No fluff, no friction—just the job done.",
+  "tone": "clean, minimal, confident, no-nonsense, precise",
+  "sections": [
+    {
+      "name": "The Workbench",
+      "purpose": "Show the core tool in action—what you see is what you get.",
+      "visualBeat": "A side-by-side layout: left panel with editable fields (description, quantity, unit price), right panel shows a live rendered invoice canvas updating in real time."
+    },
+    {
+      "name": "Zero Setup",
+      "purpose": "Reinforce the no-account, no-sign-up promise immediately.",
+      "visualBeat": "A single action button 'Start creating' centered below a bold statement, with a subtle sample invoice pre-loaded to demonstrate instant use."
+    },
+    {
+      "name": "Craft the Details",
+      "purpose": "Highlight the hidden precision—auto-calculations, taxes, discounts.",
+      "visualBeat": "A close-up of the line-item table showing auto-calculated totals with a clear, uncluttered numeric layout, accent lines separating sections."
+    },
+    {
+      "name": "Own Your Data",
+      "purpose": "Emphasize client-side privacy and offline capability.",
+      "visualBeat": "A brief icon or diagram: a downward arrow into a device with the text 'PDF saved locally, never uploaded'—minimalist, no server imagery."
+    }
+  ],
+  "heroComposition": "Full viewport dark background with a large central invoice canvas on the right, a narrow properties panel on the left with placeholder line items, and a crisp sans-serif heading 'InvoiceCraft' top-left with a small geometric mark.",
+  "logoMarkDescription": "A triangular outline (isosceles, rounded points) with a horizontal bar a third from the base, suggesting a letter 'A' or an invoice table with a subtotal line.",
+  "visualCraft": "workbench",
+  "palette": {
+    "bg": "#1e1e2f",
+    "fg": "#e0e0e0",
+    "accent": "#94a3b8",
+    "muted": "#64748b"
+  },
+  "fonts": {
+    "display": "IBM Plex Sans",
+    "body": "IBM Plex Sans"
+  }
+}
